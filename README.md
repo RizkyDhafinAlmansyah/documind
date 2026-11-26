@@ -2,7 +2,7 @@
 
 Asisten tanya jawab (RAG) untuk satu paper ilmiah berbahasa Indonesia. Sistem mencari potongan teks yang relevan, lalu meminta Gemini menjawab **hanya dari potongan itu** dan menampilkan sumbernya.
 
-Proyek belajar untuk memahami RAG dari dasar: pemotongan dokumen (chunking), embedding, pencarian, prompt, dan evaluasi. **[ISI: namamu, tanggal, tautan GitHub]**
+Proyek belajar untuk memahami RAG dari dasar: pemotongan dokumen (chunking), embedding, pencarian, prompt, dan evaluasi. **[ISI: Dhafin, 26/11/2026, [tautan GitHub](https://github.com/RizkyDhafinAlmansyah?tab=repositories)]**
 
 ## Cara kerja
 
